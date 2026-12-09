@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | `min_net_gain=4` (tương đương +10 pp trên 40 cặp val) để mức cải thiện đủ rõ ràng; `max_broken=2` và `max_protected_broken=0` để không đánh đổi bài đúng hiện có và bảo vệ tuyệt đối 8 bài protected; `max_critical=0` loại bỏ lỗi nghiêm trọng; `max_token_increase_pct=20` tránh nhồi context; `require_significance=false`, `alpha=0.10` vẫn báo p-value và CI 90%; `smoke_required=3` đảm bảo vận hành trước khi release. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
